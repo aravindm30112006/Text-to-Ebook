@@ -1,0 +1,14 @@
+\usepackage{fancyhdr,indentfirst}
+\XeTeXlinebreaklocale "ta"
+\setlength{\headheight}{16pt}
+\setlength{\parindent}{1.5em}
+\tolerance=9999
+\emergencystretch=5em
+\hfuzz=0.5pt
+\XeTeXlinebreakskip=0pt plus 1pt
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE]{\small\thepage\ \textbar\ \publisher}
+\fancyhead[RO]{\small\booktitle\ \textbar\ \thepage}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\thepage}\renewcommand{\headrulewidth}{0pt}}
+\AtBeginDocument{\renewcommand{\contentsname}{பொருளடக்கம்}}

@@ -1,0 +1,5 @@
+pandoc
+texlive-xetex
+texlive-latex-extra
+lmodern
+fonts-freefont-ttf
