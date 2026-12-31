@@ -12,3 +12,16 @@
 \fancyhead[RO]{\small\booktitle\ \textbar\ \thepage}
 \fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\thepage}\renewcommand{\headrulewidth}{0pt}}
 \AtBeginDocument{\renewcommand{\contentsname}{பொருளடக்கம்}}
+% no lines around two-column lists
+\AtBeginDocument{\let\toprule\empty\let\midrule\empty\let\bottomrule\empty}
+% 1.5 line spacing
+\usepackage{setspace}
+\doublespacing
+% font sizes: headings 20pt bold, title 28pt, author 18pt (body 10pt, header 9pt)
+\usepackage{titlesec}
+\titleformat{\chapter}[display]{\normalfont\bfseries\setstretch{1}\fontsize{20}{28}\selectfont\raggedright}{}{0pt}{}
+\makeatletter
+\renewcommand{\maketitle}{\begin{titlepage}\centering\null\vfill
+{\bfseries\fontsize{28}{38}\selectfont\@title\par}\vspace{1.5cm}
+{\fontsize{18}{26}\selectfont\@author\par}\vfill\null\end{titlepage}}
+\makeatother
